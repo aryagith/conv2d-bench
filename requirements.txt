@@ -1,0 +1,6 @@
+# Python deps for later benchmark plotting / harness (not needed for cpu_baseline).
+# Kaggle notebooks already include numpy/pandas/matplotlib; install locally with:
+#   pip install -r requirements.txt
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7

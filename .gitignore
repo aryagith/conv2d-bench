@@ -1,0 +1,35 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.dll
+*.dylib
+a.out
+cpu_baseline/test_conv2d
+cpu_baseline/test_conv2d.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# CUDA / Nsight (raw captures; keep notes in profiling/)
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+*.sqlite
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
